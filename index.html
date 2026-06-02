@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Swans Wedding Dinner at The Ivy</title>
+<style>
+    :root{--black:#050505;--white:#fff;--soft:#f6f6f6;--line:#d8d8d8;--muted:#666;}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--white);color:var(--black);font-family:Georgia,'Times New Roman',serif;line-height:1.55;padding-bottom:96px;}
+    .wrap{max-width:980px;margin:0 auto;padding:44px 22px 90px;}
+    header{text-align:center;border:1px solid var(--black);padding:46px 22px;margin-bottom:38px;position:relative;overflow:hidden;background:linear-gradient(180deg,#fff,#fafafa)}
+    header:before,header:after{content:"";position:absolute;left:24px;right:24px;height:1px;background:var(--black)}
+    header:before{top:18px} header:after{bottom:18px}
+    .eyebrow{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.35em;font-size:12px;margin-bottom:12px;}
+    h1{font-size:clamp(34px,7vw,76px);line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.06em;font-weight:400;}
+    .sub{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:13px;margin-top:18px;color:#222;}
+    .section{margin:34px 0;border-top:2px solid var(--black);padding-top:20px;}
+    h2{text-align:center;text-transform:uppercase;letter-spacing:.28em;font-size:18px;font-family:Arial,sans-serif;margin:0 0 18px;}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;}
+    .item{border-bottom:1px solid var(--line);padding:0 0 14px;}
+    .item:last-child{border-bottom:0}.name{font-size:21px;font-weight:bold;margin-bottom:5px;}.desc{font-family:Arial,sans-serif;color:#333;font-size:15px;}
+    .form-block{margin-top:48px;text-align:center;border:1px solid var(--black);padding:26px 12px;background:var(--soft)}
+    .form-block h2{margin-bottom:22px}.form-frame{display:flex;justify-content:center;overflow:hidden}.form-frame iframe{width:640px;height:480px;border:none;max-width:100%;max-height:100vh;background:white;}
+    .countdown{position:fixed;left:0;right:0;bottom:0;background:var(--black);color:var(--white);z-index:9999;border-top:1px solid #333;font-family:Arial,sans-serif;text-align:center;padding:12px 10px 14px;box-shadow:0 -8px 24px rgba(0,0,0,.18)}
+    .countdown .label{text-transform:uppercase;letter-spacing:.22em;font-size:11px;margin-bottom:5px;color:#ddd}.timer{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.timebox{min-width:64px}.num{font-size:24px;font-weight:700;line-height:1}.unit{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#ddd}
+    @media (min-width:720px){.grid{grid-template-columns:1fr 1fr}.section{margin:42px 0}.item{padding-right:18px}.name{font-size:22px}}
+    @media (max-width:480px){.wrap{padding:28px 14px 110px}.timer{gap:8px}.timebox{min-width:55px}.num{font-size:20px}.form-block{padding:18px 8px}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+<header>
+<div class="eyebrow">Wedding Menu</div>
+<h1>The Swans Wedding Dinner at The Ivy</h1>
+<div class="sub">12 July 2026</div>
+</header>
+<section class="section"><h2>Starters</h2><div class="grid">
+<div class="item"><div class="name">Steak Tartare</div><div class="desc">Hand-cut sirloin steak served with shallots, cornichons, capers, mustard, parsley and egg yolk.</div></div>
+<div class="item"><div class="name">The Ivy Classic Crispy Duck Salad</div><div class="desc">Roasted cashew nuts, sesame, watermelon, ginger and hoisin sauce.</div></div>
+<div class="item"><div class="name">Heirloom Tomato and Watermelon Salad</div><div class="desc">Cream cheese, pistachios, olives with a tomato and sherry dressing.</div></div>
+<div class="item"><div class="name">Salt &amp; Pepper Squid</div><div class="desc">Miso wasabi mayonnaise, sriracha, coriander and lime.</div></div>
+</div></section>
+<section class="section"><h2>Mains</h2><div class="grid">
+<div class="item"><div class="name">Centre-cut Fillet Steak</div><div class="desc">Matchstick potatoes, creamed spinach, served with truffle hollandaise sauce and mashed potato.</div></div>
+<div class="item"><div class="name">Moroccan-style Boneless Half Chicken</div><div class="desc">Toasted almonds, ras el hanout tomato sauce with aubergine, olives and golden raisins.</div></div>
+<div class="item"><div class="name">Chicken Milanese</div><div class="desc">Crumbed chicken breast with a fried hen's egg, truffle sauce, Parmesan and salad mâche.</div></div>
+<div class="item"><div class="name">Teriyaki Salmon</div><div class="desc">Roasted teriyaki-glazed salmon with red chilli, sesame seeds, citrus-pickled fennel, tenderstem broccoli, aromatic rice, wakame seaweed and a yuzu mayonnaise.</div></div>
+</div></section>
+<section class="section"><h2>Desserts</h2><div class="grid">
+<div class="item"><div class="name">The Ivy Chocolate Bombe</div><div class="desc">Classic melting dome with vanilla ice cream, honeycomb and hot caramel sauce.</div></div>
+<div class="item"><div class="name">Strawberry and Chantilly Pavlova</div><div class="desc">Macerated strawberries, vanilla cream and baked meringue.</div></div>
+<div class="item"><div class="name">Tiramisù</div><div class="desc">Coffee and marsala soaked savoiardi biscuit, mascarpone, dusted with cocoa powder.</div></div>
+<div class="item"><div class="name">Selection of Cheeses</div><div class="desc">With crackers, grapes, apple and apricot chutney.</div></div>
+</div></section>
+
+</main>
+<div aria-live="polite" class="countdown">
+<div class="label">Countdown to the wedding day</div>
+<div class="timer">
+<div class="timebox"><div class="num" id="days">0</div><div class="unit">Days</div></div>
+<div class="timebox"><div class="num" id="hours">0</div><div class="unit">Hours</div></div>
+<div class="timebox"><div class="num" id="minutes">0</div><div class="unit">Minutes</div></div>
+<div class="timebox"><div class="num" id="seconds">0</div><div class="unit">Seconds</div></div>
+</div>
+</div>
+<script>
+    const target = new Date('2026-07-12T00:00:00+01:00').getTime();
+    function updateCountdown(){
+      const now = Date.now();
+      let diff = Math.max(0, target - now);
+      const d = Math.floor(diff / 86400000); diff %= 86400000;
+      const h = Math.floor(diff / 3600000); diff %= 3600000;
+      const m = Math.floor(diff / 60000); diff %= 60000;
+      const s = Math.floor(diff / 1000);
+      document.getElementById('days').textContent = d;
+      document.getElementById('hours').textContent = String(h).padStart(2,'0');
+      document.getElementById('minutes').textContent = String(m).padStart(2,'0');
+      document.getElementById('seconds').textContent = String(s).padStart(2,'0');
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+  </script>
+<div style="
+text-align:center;
+padding:40px 20px 120px 20px;
+font-family:Georgia, serif;
+"><h2 style="color:#000; margin-bottom:15px;">Pre-Order Your Meal</h2><a href="https://forms.office.com/Pages/ResponsePage.aspx?id=P5g9OjaXgkaqSA3NFHaDH9t6-lbD-GtHn9yN_U9zVCtUMUVDUFJJWlRISDlTSFE4OFpQWU04T0JPMy4u" style="
+display:inline-block;
+padding:14px 28px;
+border:2px solid #000;
+color:#000;
+text-decoration:none;
+font-size:18px;
+letter-spacing:1px;
+" target="_blank">Click Here To Complete Your Wedding Meal Pre-Order</a></div></body>
+</html>
